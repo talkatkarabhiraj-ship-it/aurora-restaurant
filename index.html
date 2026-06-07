@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora Bar & Restaurant | Premium Fine Dining (Est. 2024)</title>
+    
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Experience royal fine dining at Aurora Bar & Restaurant. Est. 2024. Featuring exquisite cuisine, luxurious ambiance, and signature cocktails. Book your table today.">
+    
+    <!-- Google Fonts: Cormorant Garamond (Serif) & Montserrat (Sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 1. Luxurious Preloader -->
+    <div id="loader" class="loader-overlay">
+        <div class="loader-content">
+            <div class="loader-logo">AURORA</div>
+            <div class="loader-tagline">EST. 2024</div>
+            <div class="loader-progress-container">
+                <div id="loader-progress" class="loader-progress-bar"></div>
+            </div>
+            <span id="loader-text" class="loader-percentage">Loading Experience 0%</span>
+        </div>
+    </div>
+
+    <!-- 2. Sticky Glassmorphism Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">AURORA</span>
+                <span class="logo-sub">BAR & RESTAURANT</span>
+            </a>
+            
+            <!-- Mobile Menu Toggle Button -->
+            <button class="menu-toggle" aria-label="Toggle menu" id="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="#about" class="nav-link">Our Story</a>
+                <a href="#signatures" class="nav-link">Signatures</a>
+                <a href="#menu" class="nav-link">Menu Preview</a>
+                <a href="#chef" class="nav-link">Chef's Selection</a>
+                <a href="#gallery" class="nav-link">Ambience</a>
+                <a href="#reservations" class="nav-cta-mobile btn btn-outline-gold">Reserve Table</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#reservations" class="btn btn-outline-gold nav-reserve-btn">Reserve Table</a>
+                <a href="#reservations" class="btn btn-primary-gold nav-book-btn">Book a Table</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Hero Section with Premium Video Background -->
+    <section class="hero-container" id="home">
+        <!-- Video Background -->
+        <video autoplay loop muted playsinline id="hero-video">
+            <source src="./REFERENCE_Use_the_approved_st.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        
+        <!-- Dark gold radial gradient overlay for ambient glow -->
+        <div class="hero-glow-overlay"></div>
+        
+        <!-- Title Overlays (Slideshow) -->
+        <div class="hero-content">
+            <div class="hero-title-box active" id="hero-title-1">
+                <span class="hero-meta gold-text">AURORA FINE DINING</span>
+                <h1 class="hero-main-title">A Symphony of Flavors</h1>
+                <p class="hero-subtitle">Crafting timeless dining experiences since 2024</p>
+                <a href="#reservations" class="btn btn-primary-gold">Reserve Your Seat</a>
+            </div>
+            
+            <div class="hero-title-box" id="hero-title-2">
+                <span class="hero-meta gold-text">ROYAL AMBIENCE</span>
+                <h2 class="hero-main-title">The Art of Luxury</h2>
+                <p class="hero-subtitle">Immerse yourself in our warm, candlelit atmosphere</p>
+                <a href="#gallery" class="btn btn-outline-gold">Explore the Space</a>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span class="scroll-text">SCROLL TO DISCOVER</span>
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. About Section (Our Story) -->
+    <section class="section about-section" id="about">
+        <div class="section-container grid-2">
+            <div class="about-text-content reveal-left">
+                <span class="section-subtitle gold-text">EST. 2024</span>
+                <h2 class="section-title">A Legacy of Culinary Elegance</h2>
+                <div class="accent-line"></div>
+                <p class="section-paragraph">
+                    Born from a passion for refined gastronomy and royal hospitality, Aurora Bar & Restaurant opened its doors in 2024 to redefine the fine-dining landscape. We believe that a meal is not simply sustenance, but a curated sensory journey.
+                </p>
+                <p class="section-paragraph">
+                    Our master chefs fuse classic culinary heritage with contemporary artistry, selecting only the finest seasonal ingredients. Every dish is a canvas, designed to evoke emotions and excite the palate.
+                </p>
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <span class="highlight-num gold-text">100%</span>
+                        <span class="highlight-label">Premium Ingredients</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-num gold-text">30+</span>
+                        <span class="highlight-label">Vintage Wines</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-num gold-text">12+</span>
+                        <span class="highlight-label">Award-winning Recipes</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image-content reveal-right">
+                <div class="image-frame-gold">
+                    <img src="./interior.png" alt="Aurora Luxurious Dining Room" class="about-img">
+                    <div class="frame-tag">
+                        <span class="gold-text">AUTHENTIC AMBIENCE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Signature Dishes Section -->
+    <section class="section signatures-section dark-bg" id="signatures">
+        <div class="section-container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle gold-text">EXQUISITE CUISINE</span>
+                <h2 class="section-title">Our Signature Creations</h2>
+                <div class="accent-line center"></div>
+                <p class="section-description">A selection of our most celebrated dishes, prepared with precision and elegance.</p>
+            </div>
+            
+            <div class="signatures-grid reveal-up-delay">
+                <!-- Dish 1 -->
+                <div class="signature-card">
+                    <div class="card-img-container">
+                        <img src="./Dish (1).png" alt="Seared Wagyu Beef" class="card-img">
+                        <div class="card-price gold-text">$85</div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Seared A5 Wagyu Tenderloin</h3>
+                        <p class="card-desc">Accompanied by caramelized truffle glaze, wild chanterelles, and parsnip velvet purée.</p>
+                        <div class="card-details">
+                            <span>Pairing: Cabernet Sauvignon 2018</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 2 -->
+                <div class="signature-card">
+                    <div class="card-img-container">
+                        <img src="./Dish (2).png" alt="Pan-Seared Lobster Tail" class="card-img">
+                        <div class="card-price gold-text">$72</div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Butter Poached Maine Lobster</h3>
+                        <p class="card-desc">Served over roasted asparagus, saffron emulsion, and infused lemon-herb foam.</p>
+                        <div class="card-details">
+                            <span>Pairing: Vintage Chardonnay</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 3 -->
+                <div class="signature-card">
+                    <div class="card-img-container">
+                        <img src="./Dish (3).png" alt="Glazed Roasted Duck Breast" class="card-img">
+                        <div class="card-price gold-text">$58</div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Spiced Cherry Glazed Duck</h3>
+                        <p class="card-desc">Roasted breast with crispy skin, baby beetroots, honey-glazed carrots, and red wine reduction.</p>
+                        <div class="card-details">
+                            <span>Pairing: Pinot Noir 2020</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 4 -->
+                <div class="signature-card">
+                    <div class="card-img-container">
+                        <img src="./Dish (4).png" alt="Decadent Gold Dessert" class="card-img">
+                        <div class="card-price gold-text">$32</div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">24K Gold Aurora Chocolate dome</h3>
+                        <p class="card-desc">Rich dark chocolate mousse shell, salted caramel heart, warm espresso ganache pour-over.</p>
+                        <div class="card-details">
+                            <span>Pairing: 20-Year Tawny Port</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Menu Preview Section -->
+    <section class="section menu-preview-section" id="menu">
+        <div class="section-container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle gold-text">CULINARY JOURNAL</span>
+                <h2 class="section-title">Explore Our Menu</h2>
+                <div class="accent-line center"></div>
+            </div>
+
+            <!-- Menu Tabs -->
+            <div class="menu-tabs reveal-up">
+                <button class="tab-btn active" data-category="appetizers">Appetizers</button>
+                <button class="tab-btn" data-category="mains">Main Courses</button>
+                <button class="tab-btn" data-category="desserts">Desserts</button>
+                <button class="tab-btn" data-category="cocktails">Fine Cocktails</button>
+            </div>
+
+            <!-- Menu Grid Container -->
+            <div class="menu-grid-container reveal-up-delay">
+                <!-- Category: Appetizers (Active) -->
+                <div class="menu-tab-content active" id="appetizers">
+                    <div class="menu-items-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Truffled Forest Mushroom Arancini</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$24</span>
+                            </div>
+                            <p class="menu-item-desc">Crispy risotto balls stuffed with smoked mozzarella, shaved black truffle, and garlic aioli.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Citrus Cured Kingfish Crudo</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$28</span>
+                            </div>
+                            <p class="menu-item-desc">Thinly sliced kingfish with ruby grapefruit segments, micro cilantro, sea buckthorn oil, and sea salt.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Heritage Beetroot & Goat Curd</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$22</span>
+                            </div>
+                            <p class="menu-item-desc">Roasted beetroots, whipped goat curd, candied pistachios, watercress, and raspberry vinaigrette.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Seared Hokkaido Scallops</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$31</span>
+                            </div>
+                            <p class="menu-item-desc">Pan-seared jumbo scallops, vanilla cauliflower purée, crispy pancetta crumbles, and micro greens.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category: Mains -->
+                <div class="menu-tab-content" id="mains">
+                    <div class="menu-items-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Herb Crust Rack of Lamb</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$62</span>
+                            </div>
+                            <p class="menu-item-desc">Dijon and herb crust lamb rack, rosemary potatoes, mint pea purée, and dark lamb jus.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Pan-Roasted Chilean Sea Bass</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$59</span>
+                            </div>
+                            <p class="menu-item-desc">Served with baby bok choy, wild mushrooms, and a ginger-infused lemongrass broth.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Wild Mushroom & Truffle Pappardelle</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$46</span>
+                            </div>
+                            <p class="menu-item-desc">Fresh housemade egg pasta, slow-cooked forest mushrooms, porcini cream sauce, and grated pecorino romano.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Royal Beef Wellington (For Two)</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$145</span>
+                            </div>
+                            <p class="menu-item-desc">Center-cut beef tenderloin wrapped in mushroom duxelles, prosciutto, and golden puff pastry. Served with truffle jus.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category: Desserts -->
+                <div class="menu-tab-content" id="desserts">
+                    <div class="menu-items-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Madagascar Vanilla Crème Brûlée</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$18</span>
+                            </div>
+                            <p class="menu-item-desc">Classic baked custard with real vanilla bean seeds and a perfectly caramelized sugar crust.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Pistachio & Raspberry Mille-Feuille</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$21</span>
+                            </div>
+                            <p class="menu-item-desc">Crispy puff pastry layers, rich Sicilian pistachio diplomat cream, and fresh local raspberries.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Deconstructed Lemon & Yuzu Tart</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$19</span>
+                            </div>
+                            <p class="menu-item-desc">Yuzu curd cream, toasted Italian meringue peaks, butter shortbread crumbs, and mint gelee.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Artisanal Fine Cheese Selection</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$28</span>
+                            </div>
+                            <p class="menu-item-desc">Three curated local and international cheeses, honeycomb, fig compote, and gourmet seed crackers.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category: Cocktails -->
+                <div class="menu-tab-content" id="cocktails">
+                    <div class="menu-items-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">The Golden Aurora Elixir</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$26</span>
+                            </div>
+                            <p class="menu-item-desc">Gold-infused single-malt Scotch, sweet vermouth, orange bitters, smoked with white oak chips tableside.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Lavender Blossom Gimlet</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$22</span>
+                            </div>
+                            <p class="menu-item-desc">Premium artisanal gin, housemade organic lavender syrup, fresh squeezed lime, floral essence mist.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Midnight Velvet Negroni</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$24</span>
+                            </div>
+                            <p class="menu-item-desc">Charcoal-filtered gin, Campari infused with dark berries, sweet vermouth, garnished with a dried blackberry wheel.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Imperial Royal French 75</h4>
+                                <span class="menu-item-dots"></span>
+                                <span class="menu-item-price">$25</span>
+                            </div>
+                            <p class="menu-item-desc">Cognac VSOP, lemon juice, rich simple syrup, topped off with premium champagne and a long lemon twist.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-cta text-center reveal-up">
+                <a href="#reservations" class="btn btn-outline-gold">Reserve to Dine</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Chef's Specialties (Quote & Spotlight) -->
+    <section class="section chef-section dark-bg" id="chef">
+        <div class="section-container grid-2">
+            <div class="chef-image-content reveal-left">
+                <div class="image-frame-gold inset-shadow">
+                    <img src="./chef_marco.png" alt="Executive Chef Marco Aurélius" class="chef-img">
+                    <div class="frame-tag top-left">
+                        <span class="gold-text">EXECUTIVE CHEF</span>
+                    </div>
+                </div>
+            </div>
+            <div class="chef-text-content reveal-right">
+                <span class="section-subtitle gold-text">MEET THE VISION</span>
+                <h2 class="section-title">Artistry in Every Detail</h2>
+                <div class="accent-line"></div>
+                <blockquote class="chef-quote">
+                    "Gastronomy is the ultimate form of art. It does not just speak to the eyes or the palate, but triggers long-forgotten memories. In Aurora, we strive to make every plate a performance and every dining experience an everlasting royal memory."
+                </blockquote>
+                <div class="chef-signature-block">
+                    <div class="chef-name">Marco Aurélius</div>
+                    <div class="chef-title">Executive Chef & Culinary Director</div>
+                </div>
+                <div class="chef-credentials">
+                    <div class="credential-item">
+                        <i class="fa-solid fa-star gold-text"></i>
+                        <span>Michelin Background</span>
+                    </div>
+                    <div class="credential-item">
+                        <i class="fa-solid fa-wine-glass gold-text"></i>
+                        <span>Sommelier Curated Pairings</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Gallery / Ambience Section -->
+    <section class="section gallery-section" id="gallery">
+        <div class="section-container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle gold-text">AURORA SPACES</span>
+                <h2 class="section-title">Capturing the Ambience</h2>
+                <div class="accent-line center"></div>
+                <p class="section-description">A glimpse into our sophisticated rooms, warm candlelit lighting, and architectural details.</p>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid reveal-up-delay">
+                <div class="gallery-item" data-index="0">
+                    <img src="./Exterior.png" alt="Aurora Grand Entrance" class="gallery-img">
+                    <div class="gallery-hover">
+                        <span class="gold-text">Grand Entrance</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="1">
+                    <img src="./interior.png" alt="Luxury Main Dining Room" class="gallery-img">
+                    <div class="gallery-hover">
+                        <span class="gold-text">Main Dining Room</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <img src="./Dish (5).png" alt="Exquisite Plating Detail" class="gallery-img">
+                    <div class="gallery-hover">
+                        <span class="gold-text">Exquisite Plating</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="3">
+                    <img src="./Dish (6).png" alt="Sommelier Selections" class="gallery-img">
+                    <div class="gallery-hover">
+                        <span class="gold-text">Sommelier Selection</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="4">
+                    <img src="./Dish (7).png" alt="Ambient Candlelit Table" class="gallery-img">
+                    <div class="gallery-hover">
+                        <span class="gold-text">Candlelit Tables</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="5">
+                    <img src="./Dish (8).png" alt="Pastry Chef Creations" class="gallery-img">
+                    <div class="gallery-hover">
+                        <span class="gold-text">Pastry Selection</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal for Gallery -->
+    <div id="gallery-lightbox" class="lightbox-modal">
+        <button class="lightbox-close" aria-label="Close Lightbox">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous Image">&#10094;</button>
+        <div class="lightbox-content-wrapper">
+            <img src="" id="lightbox-img" alt="Enlarged View">
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+        <button class="lightbox-next" aria-label="Next Image">&#10095;</button>
+    </div>
+
+    <!-- 9. Reservation Section -->
+    <section class="section reservation-section dark-bg" id="reservations">
+        <div class="reservation-bg-glow"></div>
+        <div class="section-container max-w-700 reveal-up">
+            <div class="section-header text-center">
+                <span class="section-subtitle gold-text">SECURE YOUR EXPERIENCE</span>
+                <h2 class="section-title">Table Reservation</h2>
+                <div class="accent-line center"></div>
+                <p class="section-description">Due to high demand and curated seating, we recommend reserving 48 hours in advance.</p>
+            </div>
+
+            <!-- Booking Card -->
+            <div class="reservation-card">
+                <form id="booking-form" class="booking-form" novalidate>
+                    <div class="form-row grid-2">
+                        <div class="form-group">
+                            <label for="booking-name" class="form-label">Full Name</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user input-icon"></i>
+                                <input type="text" id="booking-name" class="form-input" placeholder="Your Name" required>
+                            </div>
+                            <span class="error-msg" id="name-error">Please enter your name</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-phone" class="form-label">Phone Number</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-phone input-icon"></i>
+                                <input type="tel" id="booking-phone" class="form-input" placeholder="Phone Number" required>
+                            </div>
+                            <span class="error-msg" id="phone-error">Please enter a valid phone number</span>
+                        </div>
+                    </div>
+
+                    <div class="form-row grid-2">
+                        <div class="form-group">
+                            <label for="booking-email" class="form-label">Email Address</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-envelope input-icon"></i>
+                                <input type="email" id="booking-email" class="form-input" placeholder="Email Address" required>
+                            </div>
+                            <span class="error-msg" id="email-error">Please enter a valid email</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-guests" class="form-label">Number of Guests</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-users input-icon"></i>
+                                <select id="booking-guests" class="form-input" required>
+                                    <option value="" disabled selected>Select Guests</option>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="5">5 Guests</option>
+                                    <option value="6">6 Guests</option>
+                                    <option value="7">7 Guests</option>
+                                    <option value="8">8+ Guests (Contact Us)</option>
+                                </select>
+                            </div>
+                            <span class="error-msg" id="guests-error">Please select guest count</span>
+                        </div>
+                    </div>
+
+                    <div class="form-row grid-2">
+                        <div class="form-group">
+                            <label for="booking-date" class="form-label">Preferred Date</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-calendar input-icon"></i>
+                                <input type="date" id="booking-date" class="form-input" required>
+                            </div>
+                            <span class="error-msg" id="date-error">Please select a future date</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-time" class="form-label">Preferred Time</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-clock input-icon"></i>
+                                <select id="booking-time" class="form-input" required>
+                                    <option value="" disabled selected>Select Time</option>
+                                    <option value="17:00">5:00 PM</option>
+                                    <option value="17:30">5:30 PM</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="18:30">6:30 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="19:30">7:30 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="20:30">8:30 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                    <option value="21:30">9:30 PM</option>
+                                    <option value="22:00">10:00 PM</option>
+                                </select>
+                            </div>
+                            <span class="error-msg" id="time-error">Please select a dining time</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-notes" class="form-label">Dietary Notes / Special Occasion (Optional)</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-pencil input-icon note-icon"></i>
+                            <textarea id="booking-notes" class="form-input form-textarea" placeholder="E.g., Gluten allergy, Celebrating anniversary, quiet corner table request..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-submit text-center">
+                        <button type="submit" class="btn btn-primary-gold w-full" id="submit-btn">
+                            <span id="btn-text">Confirm Royal Reservation</span>
+                            <span id="btn-spinner" class="spinner hidden"></span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Success Overlay -->
+                <div id="booking-success" class="booking-success-overlay hidden">
+                    <div class="success-message">
+                        <div class="success-icon-container">
+                            <i class="fa-solid fa-circle-check success-icon gold-text"></i>
+                        </div>
+                        <h3 class="success-title">Reservation Requested</h3>
+                        <p class="success-desc">Thank you, <span id="summary-name" class="gold-text">Guest</span>. We have received your request for a party of <span id="summary-guests" class="gold-text">2</span> on <span id="summary-date" class="gold-text">Date</span> at <span id="summary-time" class="gold-text">Time</span>.</p>
+                        <p class="success-subdesc">An elegant confirmation code and booking details have been sent to your email. We look forward to hosting you.</p>
+                        <button class="btn btn-outline-gold" id="close-success-btn">Done</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <!-- Col 1: Logo & Tagline -->
+                <div class="footer-col footer-about">
+                    <div class="footer-logo">AURORA</div>
+                    <p class="footer-about-text">A place where luxury meets culinary artistry. Est. 2024. Elevating the art of dining in an ambient, royal atmosphere.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Tripadvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+                        <a href="#" class="social-link" aria-label="Yelp"><i class="fa-brands fa-yelp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Hours -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">Opening Hours</h4>
+                    <ul class="footer-hours-list">
+                        <li>
+                            <span class="hours-day">Dinner Service</span>
+                            <span class="hours-time">Mon - Sun: 5:00 PM - 11:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="hours-day">Lounge & Bar</span>
+                            <span class="hours-time">Mon - Thu: 5:00 PM - 12:00 AM</span>
+                        </li>
+                        <li>
+                            <span class="hours-day">Lounge & Bar</span>
+                            <span class="hours-time">Fri - Sun: 5:00 PM - 2:00 AM</span>
+                        </li>
+                        <li class="gold-text italic">
+                            *Reservations highly recommended
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact Info -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contact Details</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot contact-icon gold-text"></i>
+                            <span>100 Royal Esplanade, Suite 400, Metropolitan City</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone contact-icon gold-text"></i>
+                            <a href="tel:+15558921824">+1 (555) 892-1824</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope contact-icon gold-text"></i>
+                            <a href="mailto:reservations@auroradining.com">reservations@auroradining.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aurora Bar & Restaurant. All Rights Reserved. Crafted with royal elegance.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
